@@ -6,7 +6,7 @@
 
 Les révisions sont planifiées avec l'algorithme de **répétition espacée FSRS 6**, et le **rythme d'apprentissage s'ajuste tout seul** d'après les performances mesurées. L'interface est entièrement en français.
 
-> **Statut : prototype (v0.1.0).** L'application est fonctionnelle de bout en bout ; l'APK est disponible dans les [Releases GitHub](https://github.com/Omikrone/HSK-Trainer/releases) (Android 8.0+).
+> **Statut : prototype (v0.1.0).** L'application est fonctionnelle de bout en bout ; le code et l'APK (Android 8.0+) sont disponibles sur demande.
 
 ## Une séance d'apprentissage
 
@@ -60,4 +60,4 @@ La couche `domain` est du **Kotlin pur, sans dépendance Android**, ce qui perme
 - **Algorithmique appliquée** : répétition espacée, planification sous contrainte de temps, régulation par rétroaction, reconnaissance géométrique de tracés.
 - **Ingénierie des données** : pipeline reproductible multi-sources, gestion des licences (CC BY-SA, CC BY, Arphic).
 - **Qualité logicielle** : tests unitaires et instrumentés, migrations de base testées, intégration continue.
-- **Conception documentée** : un [journal de conception](https://github.com/Omikrone/HSK-Trainer/blob/main/docs/CONCEPTION.md) justifie chaque règle de l'application par le problème concret qu'elle corrige.
+- **Conception documentée** : un journal de conception justifie chaque règle de l'application par le problème concret qu'elle corrige.

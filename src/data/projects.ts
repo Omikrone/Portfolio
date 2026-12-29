@@ -19,7 +19,6 @@ export const projectsData: Project[] = [
       "Tests & CI GitHub Actions"
     ],
     imageUrl: getAssetPath("/assets/projects/hanzi-coach/logo.png"),
-    repoLink: "https://github.com/Omikrone/HSK-Trainer",
     category: 'personal',
     featured: true,
     longDescription: true,
